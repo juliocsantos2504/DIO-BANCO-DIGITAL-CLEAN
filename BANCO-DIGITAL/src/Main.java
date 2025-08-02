@@ -6,8 +6,9 @@ public class Main {
         julio.setNome("Julio");
         Conta cc = new ContaCorrente(julio);
         cc.depositar(100);
-        Conta poupanca = new ContaPoupanca(julio);
+        ContaPoupanca poupanca = new ContaPoupanca(julio);
         cc.transferir(99,poupanca);
+        poupanca.aplicarRendimento();
         cc.ImprimirExtrato();
         poupanca.ImprimirExtrato();
     }
